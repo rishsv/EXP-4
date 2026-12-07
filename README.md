@@ -1,5 +1,6 @@
-# EXP-4
 # EXP. NO. 4. 		
+# Reg: 212225040338
+# Name: Rishwanth S V
 # HALFWAVE  AND FULL WAVE  RECTIFIERS
 
 # AIM: 
